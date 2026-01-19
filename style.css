@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  padding: 20px;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+button {
+  background: #00c853;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+hr {
+  margin: 20px 0;
+}
+
+.box {
+  background: #222;
+  padding: 10px;
+  margin: 5px 0;
+}
+.box div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#totals .box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

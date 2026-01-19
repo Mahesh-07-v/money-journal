@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="manifest" href="manifest.json">
+    <title>My Money Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<h1>💰 My Money Journal</h1>
+
+<!-- TOTAL AMOUNT DASHBOARD -->
+<h2>Total Amounts</h2>
+<div id="totals"></div>
+
+<input id="totalName" placeholder="Name (Wallet, Bank...)" />
+<input id="totalValue" type="number" placeholder="Amount ₹" />
+<button onclick="addTotal()">Add / Update</button>
+
+<hr>
+
+<!-- DAILY ENTRY -->
+<h2>Add Today’s Entry</h2>
+<input id="activity" placeholder="What did I do?" />
+<input id="amountInput" type="number" placeholder="Amount ₹" />
+<button onclick="addEntry()">Add Entry</button>
+
+<h3 id="todayTotal">Today spent: ₹0</h3>
+<h3 id="monthTotal">This month spent: ₹0</h3>
+
+<hr>
+
+<!-- DAILY LOGS -->
+<h2>Daily Logs</h2>
+<div id="logs"></div>
+
+<script src="script.js"></script>
+<script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+      .then(() => console.log('Service Worker Registered'))
+      .catch(err => console.log('Service Worker failed:', err));
+    }
+</script>
+
+</body>
+</html>

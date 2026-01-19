@@ -1,0 +1,15 @@
+{
+  "name": "My Money Journal",
+  "short_name": "MoneyJournal",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#00c853",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
