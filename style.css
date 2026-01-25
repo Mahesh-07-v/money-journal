@@ -37,3 +37,8 @@ hr {
   justify-content: space-between;
   align-items: center;
 }
+.box.total.active {
+  outline: 2px solid #00ff88;
+  box-shadow: 0 0 10px #00ff88;
+}
+
